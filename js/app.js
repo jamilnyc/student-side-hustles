@@ -65,7 +65,7 @@ function calc(){
 $("#rate").addEventListener("input",calc);$("#hours").addEventListener("input",calc);
 
 $("#share").addEventListener("click",async()=>{
-  const data={title:document.title,text:"Low-cost gigs for NYC high schoolers",url:location.href.split("#")[0]};
+  const data={title:document.title,text:"Low-cost gigs for NYC students",url:location.href.split("#")[0]};
   try{
     if(navigator.share){await navigator.share(data);}
     else{await navigator.clipboard.writeText(data.url);$("#share").textContent="Link copied ✓";setTimeout(()=>$("#share").textContent="Share this page",2000);}
