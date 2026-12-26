@@ -8,6 +8,10 @@ A single-page static site, "Teen Side Hustles in NYC", for high schoolers aged 1
 
 To run it, open `index.html` in a browser, or serve it with `python3 -m http.server`.
 
+## Deployment
+
+The site is hosted on GitHub Pages at https://jamilnyc.github.io/student-side-hustles/, published from the root of `main`. Pushing to `main` updates the public site.
+
 ## Architecture
 
 The gig cards are rendered by JS; all other sections (rules, safety, resources, footer) are static HTML.
