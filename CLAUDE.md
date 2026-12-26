@@ -4,7 +4,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 ## Overview
 
-A single-page static site, "Teen Side Hustles in NYC", for high schoolers aged 14–17. Everything (CSS, markup, data, JS) lives in `index.html`. There are no dependencies, build step, linter or tests.
+A single-page static site, "Teen Side Hustles in NYC", for high schoolers aged 14–17. There are no dependencies, build step, linter or tests.
 
 To run it, open `index.html` in a browser, or serve it with `python3 -m http.server`.
 
@@ -13,6 +13,13 @@ To run it, open `index.html` in a browser, or serve it with `python3 -m http.ser
 The site is hosted on GitHub Pages at https://jamilnyc.github.io/student-side-hustles/, published from the root of `main`. Pushing to `main` updates the public site.
 
 ## Architecture
+
+- `index.html`: markup and static content
+- `css/styles.css`: all styles
+- `js/gigs.js`: the `GIGS` data
+- `js/app.js`: cards, filters, earnings estimator, share button and hash deep link
+
+The two scripts are classic scripts sharing one global scope, loaded at the end of `<body>` with `gigs.js` first. Keep it that way rather than using ES modules or `fetch`, so the page still works when opened from disk. Asset paths must stay relative because the site is served from the `/student-side-hustles/` subpath.
 
 The gig cards are rendered by JS; all other sections (rules, safety, resources, footer) are static HTML.
 
@@ -23,7 +30,7 @@ The gig cards are rendered by JS; all other sections (rules, safety, resources, 
 - The budget filter compares `costMin`; the cost sort uses `costMax`. `costTxt` is the displayed string and must be kept in sync with both by hand.
 - Search covers only `name`, `why` and `start`, not `watch` or `pay`.
 
-Colors are CSS variables on `:root`, with dark mode overriding them via `prefers-color-scheme`. The header gradient and share button are hardcoded.
+Colors are CSS variables on `:root`, with dark mode overriding them via `prefers-color-scheme`. The header gradient and share button colors are hardcoded.
 
 ## Keeping content in sync
 
