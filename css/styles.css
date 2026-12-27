@@ -1,6 +1,7 @@
 :root{
   --bg:#f6f7f9;--card:#fff;--ink:#111827;--muted:#5b6472;--line:#e5e7eb;
   --brand:#0f766e;--brand-ink:#fff;--accent:#f59e0b;--soft:#e6f4f2;--warn:#fff7e6;--warn-line:#f5d48a;
+  --cost-bg:#fecaca;--cost-ink:#7f1d1d;
   --shadow:0 1px 2px rgba(0,0,0,.05),0 4px 14px rgba(0,0,0,.05);
 }
 @media (prefers-color-scheme:dark){
@@ -37,7 +38,7 @@ input[type=range]{width:100%;accent-color:var(--brand)}
 .title{font-weight:700;font-size:1.05rem}
 .meta{display:flex;gap:6px;flex-wrap:wrap;margin-top:6px}
 .tag{font-size:.78rem;border-radius:999px;padding:3px 9px;background:var(--soft);color:var(--ink)}
-.tag.cost{background:var(--brand);color:var(--brand-ink);font-weight:600}
+.tag.cost{background:var(--cost-bg);color:var(--cost-ink);font-weight:600}
 .chev{margin-left:auto;color:var(--muted);transition:transform .2s;flex:none;align-self:center}
 .card.open .chev{transform:rotate(180deg)}
 .body{display:none;padding:0 16px 16px;border-top:1px solid var(--line)}

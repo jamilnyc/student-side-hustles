@@ -10,7 +10,7 @@ function card(g){
     <span class="emoji" aria-hidden="true">${g.e}</span>
     <span style="flex:1;min-width:0">
       <span class="title">${g.name}</span>
-      <span class="meta"><span class="tag cost">${g.costTxt}</span><span class="tag">${g.pay}</span><span class="tag">${seasons}</span></span>
+      <span class="meta"><span class="tag cost">Cost: ${g.costTxt}</span><span class="tag">${g.pay}</span><span class="tag">${seasons}</span></span>
     </span>
     <svg class="chev" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
   </button>
