@@ -41,5 +41,5 @@ Some facts are repeated by hand:
 - The number of gigs appears in the `og:description` meta tag ("11 low-cost gigs").
 - The top budget of $70 appears in the `#budget` slider's `max` and `value`, the `#budgetVal` text and the "$0 – $70" label. Update these if a gig's `costMin` exceeds 70.
 - Several external links appear both in a gig's `links` and in the "Helpful resources" list.
-- Legal and safety claims (working papers, power equipment, no ladders, street vending, 18+ apps) appear in "Rules to know first" and again in individual gigs' `why`, `start` and `watch` text.
+- Legal and safety claims (working papers, power equipment, no ladders, street vending, 18+ apps) appear in "Rules to know first", the "Gig apps for adults (18+)" section and again in individual gigs' `why`, `start` and `watch` text.
 - The footer has a "Last updated" date, and its disclaimer says only the babysitting averages come from published sources. Other pay figures are prefixed "est.".
